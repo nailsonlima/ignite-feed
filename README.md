@@ -1,69 +1,53 @@
-# React + TypeScript + Vite
+# <div align="center">🔥 Ignite Feed</div>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p>O <strong>Ignite Feed</strong> é uma aplicação web que simula um feed de rede social, criada para aplicar conceitos fundamentais do React. É um projeto focado em componentização, gerenciamento de estado, imutabilidade e boas práticas de desenvolvimento com TypeScript. 🚀</p>
+<p>Este projeto foi desenvolvido durante a trilha de React.js do bootcamp Ignite da Rocketseat.</p>
 
-Currently, two official plugins are available:
+## 🚀 Tecnologias
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+-   ⚛️ [React.js](https://react.dev/)
+-   🌐 [TypeScript](https://www.typescriptlang.org/)
+-   ⚡ [Vite](https://vitejs.dev/)
+-   💄 [CSS Modules](https://github.com/css-modules/css-modules)
 
-## Expanding the ESLint configuration
+## <div align="center">🧠 Funcionalidades</div>
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+-   **Listagem de Posts:** Renderização de uma lista de posts de forma dinâmica.
+-   **Adicionar Comentários:** Criação de novos comentários através de um formulário controlado (*controlled form*).
+-   **Deletar Comentários:** Remoção de comentários da lista, praticando o conceito de imutabilidade.
+-   **Aplaudir:** Funcionalidade de "like" para interação, atualizando o estado do componente.
+-   **Componentização:** A interface é toda dividida em componentes reutilizáveis (Header, Post, Comment, etc.).
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## <div align="center">📸 Tela do projeto</div>
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+<p>🔸 Interface principal do feed</p>
+<img src="./assets/ignite-feed.png" alt="Tela principal do Ignite Feed"/>
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## <div align="center">⚙️ Como rodar localmente</div>
+
+```bash
+# Clone o repositório
+# Lembre-se de substituir pelo seu user do GitHub
+git clone [https://github.com/nailsonlima/ignite-feed](https://github.com/nailsonlima/ignite-feed)
+
+# Acesse a pasta do projeto
+cd ignite-feed
+
+# Instale as dependências
+npm install
+
+# Rode o servidor de desenvolvimento
+npm run dev
+
+# Acesse no navegador
+http://localhost:5173
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+🤝 Contribuição
+Sinta-se livre para usar, sugerir melhorias ou contribuir com este projeto. Toda colaboração é bem-vinda! 🚀
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+👨‍💻 Autor
+Feito com dedicação e muito café por Nailson Lima! ☕🚀
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+🎯 Agradecimento
+Obrigado por acessar este projeto! 💜
